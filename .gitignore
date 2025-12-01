@@ -1,0 +1,18 @@
+# Fichiers compilés
+bin/
+*.class
+
+# Fichiers IDE
+.idea/
+*.iml
+.vscode/
+*.project
+*.classpath
+.settings/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
